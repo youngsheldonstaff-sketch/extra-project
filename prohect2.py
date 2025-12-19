@@ -1,7 +1,7 @@
-def return2():
-    n= int(input("enter a number: "))
-    
-    print (n*2)
-return2()
+def n():
+    n = int(input("Enter a number: "))
+    print(n * 2)
+
 
     
+n()
